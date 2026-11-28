@@ -1,15 +1,15 @@
 {
     "lang": "my",
-    "build": 2026112001,
-    "name": "Apktool_M_v2.4.0-261120(2026112001)",
+    "build": 2026112801,
+    "name": "Apktool_M_v2.4.0-261128(2026112801)",
     "size": "16,23 MiB",
     "size_arm64-v8a": "13,19 MiB",
     "size_armeabi-v7a": "12,74 MiB",
     "size_x86": "13,47 MiB",
     "size_x86_64": "13,31 MiB",
-    "date": "20/11/2026 15:29 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261120(2026112001).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/980cf1bc96874f45197cc1d2f0f24879e3d7857a35315188f33ce388cccc6fe3/detection",
-    "changes": "ဗားရှင်း 261120 တွင်အသစ်:\n-ကြည့်ရှုရန် WOFF စာလုံးများအတွက်အထောက်အပံ့ကိုထည့်သွင်းထားသည်;\n-သင်ဟာ disabled applications တွေကို application list sorted list မှာကြည့်နိုင်ပါတယ်။;\n-စာရင်းများတွင်အမည်များအတွက် row count setting ကိုထည့်သွင်းထားသည်;\n-ဘာသာပြန်မှုအတွင်းကိုးကားထားသော string များကိုပြင်ဆင်ရန် setting ကိုထည့်သွင်းထားသည်;\n-apk တွင် pairip ကာကွယ်ရေး၏ပိုမိုကောင်းမွန်သောအဓိပ္ပာယ်ဖွင့်ဆိုချက်;\n-အသေးစားပြင်ဆင်မှုများနှင့်တိုးတက်မှုများ;",
+    "date": "28/11/2026 14:23 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261128(2026112801).apk?b=01",
+    "vt_url": "https://www.virustotal.com/gui/file/56cb086d28faf8356d0b315c2e93f04d2b47277a279a231fe7ebdf9a1158380f/detection",
+    "changes": "ဗားရှင်း 261128 တွင်အသစ်:\n-dex processing သည်လက်မှတ်စစ်ဆေးမှုကိုဖျက်သောအခါအနည်းငယ်မြန်ဆန်သင့်သည်။;\n-ပုံရိပ်ကို vector သို့ပြောင်းလဲခြင်း၏optimization;\n-အချို့ကိစ္စများတွင်စာသားတည်းဖြတ်သူကိုအသုံးပြုသောအခါပရိုဂရမ်ပျက်ကျမှုများကိုပြင်ဆင်ခြင်း;\n-အပ်ဒိတ်လုပ်ထားသောငွေလွှဲပြောင်းမှုများ;\n-အသေးစားပြင်ဆင်မှုများနှင့်တိုးတက်မှုများ;",
     "strip_changes": ""
 }

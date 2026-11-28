@@ -1,15 +1,15 @@
 {
     "lang": "ko",
-    "build": 2026112001,
-    "name": "Apktool_M_v2.4.0-261120(2026112001)",
+    "build": 2026112801,
+    "name": "Apktool_M_v2.4.0-261128(2026112801)",
     "size": "16,23 MiB",
     "size_arm64-v8a": "13,19 MiB",
     "size_armeabi-v7a": "12,74 MiB",
     "size_x86": "13,47 MiB",
     "size_x86_64": "13,31 MiB",
-    "date": "20/11/2026 15:29 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261120(2026112001).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/980cf1bc96874f45197cc1d2f0f24879e3d7857a35315188f33ce388cccc6fe3/detection",
-    "changes": "버전 261120 의 새로운 기능:\n-보기 위해 글꼴 지원 추가;\n-당신은 응용 프로그램의 정렬 된 목록에서 비활성화 된 응용 프로그램을 볼 수 있습니다.;\n-목록의 이름에 대한 추가 행 수 설정;\n-번역하는 동안 인용 문자열을 수정하기위한 설정을 추가;\n-파이립 보호의 정의가 개선되었습니다.;\n-사소한 수정 및 개선;",
+    "date": "28/11/2026 14:23 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261128(2026112801).apk?b=01",
+    "vt_url": "https://www.virustotal.com/gui/file/56cb086d28faf8356d0b315c2e93f04d2b47277a279a231fe7ebdf9a1158380f/detection",
+    "changes": "버전 261128 의 새로운 기능:\n-서명 확인을 삭제할 때 덱스 처리가 약간 빨라야합니다.;\n-벡터로 이미지 변환 최적화;\n-어떤 경우에는 텍스트 편집기를 사용할 때 프로그램 충돌 수정;\n-업데이트 전송;\n-사소한 수정 및 개선;",
     "strip_changes": ""
 }

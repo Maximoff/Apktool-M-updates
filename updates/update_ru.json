@@ -7,9 +7,9 @@
     "size_armeabi-v7a": "12,74 MiB",
     "size_x86": "13,47 MiB",
     "size_x86_64": "13,31 MiB",
-    "date": "28\/11\/2026 14:23 (GMT+3)",
-    "loadurl": "https:\/\/raw.githubusercontent.com\/Maximoff\/Apktool-M-updates\/main\/files\/Apktool_M_v2.4.0-261128(2026112801).apk?b=01",
-    "vt_url": "https:\/\/www.virustotal.com\/gui\/file\/56cb086d28faf8356d0b315c2e93f04d2b47277a279a231fe7ebdf9a1158380f\/detection",
+    "date": "28/11/2026 14:23 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261128(2026112801).apk?b=01",
+    "vt_url": "https://www.virustotal.com/gui/file/56cb086d28faf8356d0b315c2e93f04d2b47277a279a231fe7ebdf9a1158380f/detection",
     "changes": "Новое в версии 261128:\n- обработка дексов при удалении проверки подписи должна происходить немного быстрее;\n- оптимизация преобразования изображений в вектор;\n- исправление падений программы при использовании текстового редактора в некоторых случаях;\n- обновлены переводы;\n- мелкие исправления и улучшения;",
     "strip_changes": ""
 }

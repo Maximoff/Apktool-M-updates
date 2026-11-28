@@ -1,15 +1,15 @@
 {
     "lang": "vi",
-    "build": 2026112001,
-    "name": "Apktool_M_v2.4.0-261120(2026112001)",
+    "build": 2026112801,
+    "name": "Apktool_M_v2.4.0-261128(2026112801)",
     "size": "16,23 MiB",
     "size_arm64-v8a": "13,19 MiB",
     "size_armeabi-v7a": "12,74 MiB",
     "size_x86": "13,47 MiB",
     "size_x86_64": "13,31 MiB",
-    "date": "20/11/2026 15:29 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261120(2026112001).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/980cf1bc96874f45197cc1d2f0f24879e3d7857a35315188f33ce388cccc6fe3/detection",
-    "changes": "Mới trong phiên bản 261120:\n- Thêm hỗ trợ cho PHÔNG CHỮ WOFF để xem;\n- bạn có thể xem các ứng dụng bị vô hiệu hóa trong danh sách các ứng dụng được sắp xếp.;\n- đã thêm cài đặt số hàng cho tên trong danh sách;\n- đã thêm cài đặt để sửa các chuỗi được trích dẫn trong quá trình dịch;\n- cải thiện định nghĩa về bảo vệ cặp trong apk;\n- sửa chữa nhỏ và cải tiến;",
+    "date": "28/11/2026 14:23 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261128(2026112801).apk?b=01",
+    "vt_url": "https://www.virustotal.com/gui/file/56cb086d28faf8356d0b315c2e93f04d2b47277a279a231fe7ebdf9a1158380f/detection",
+    "changes": "Mới trong phiên bản 261128:\n- xử lý dex nên nhanh hơn một chút khi xóa xác minh chữ ký;\n- tối ưu hóa chuyển đổi hình ảnh sang vector;\n- sửa lỗi chương trình gặp sự cố khi sử dụng trình soạn thảo văn bản trong một số trường hợp;\n- cập nhật chuyển;\n- sửa chữa nhỏ và cải tiến;",
     "strip_changes": ""
 }
