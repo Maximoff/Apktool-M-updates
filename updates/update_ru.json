@@ -7,9 +7,9 @@
     "size_armeabi-v7a": "12,74 MiB",
     "size_x86": "13,48 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09\/12\/2026 17:44 (GMT+3)",
-    "loadurl": "https:\/\/raw.githubusercontent.com\/Maximoff\/Apktool-M-updates\/main\/files\/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https:\/\/www.virustotal.com\/gui\/file\/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd\/detection",
+    "date": "09/12/2026 17:44 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
+    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
     "changes": "Новое в версии 261209:\n- оптимизирована функция сравнения текстовых файлов, должно стать быстрее и плавнее;\n- исправлена проблема с локальным сервером, когда сервер мог быть недоступен для других устройств;\n- добавлена функция сравнения содержимого двух папок, для этого папки нужно выделить;\n- улучшена функция исправления кавычек в переводчике, теперь она должна удалять только действительно бесполезные кавычки, но могут возникнуть ошибки;\n- улучшено меню выделения в редакторе, расширено для режима только чтения;\n- мелкие исправления и улучшения;",
     "strip_changes": ""
 }
