@@ -1,15 +1,15 @@
 {
     "lang": "uz",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "261209 versiyadagi yangiliklar:\n- matnli fayllarni taqqoslash funksiyasi optimallashtirildi, u tezroq va ravonroq ishlashi kerak;\n- mahalliy server bilan bog‘liq muammo tuzatildi, bunda server boshqa qurilmalar uchun mavjud bo‘lmasligi mumkin edi;\n- ikkita jild tarkibini solishtirish funksiyasi qo‘shildi, buning uchun jildlarni ajratib ko‘rsatish kerak;\n- tarjimonda qo‘shtirnoqlarni tuzatish funksiyasi takomillashtirildi, endi u faqat haqiqatan ham foydasiz qo‘shtirnoqlarni olib tashlashi kerak, ammo xatolar yuzaga kelishi mumkin;\n- muharrirdagi ajratish menyusi takomillashtirildi, faqat o‘qish rejimi uchun kengaytirildi;\n- kichik tuzatishlar va yaxshilanishlar;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "261211 versiyadagi yangiliklar:\n- har bir mavzu uchun alohida jild rangini tanlash sozlamasi qo‘shildi;\n- sozlamalar zaxirasida endi muharrirning foydalanuvchi mavzularini saqlash mumkin;\n- mahalliy serverni to‘xtatishda dasturning ishdan chiqishiga olib keladigan xato tuzatildi;\n- tarjimonda styled-satrlar ta’rifi yaxshilandi;\n- xatolar tuzatildi, turli yaxshilanishlar amalga oshirildi;",
     "strip_changes": ""
 }

@@ -1,15 +1,15 @@
 {
     "lang": "hu",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "Új verzió 26/1209:\n- optimalizálta a szöveges fájl összehasonlító funkciót, gyorsabbá és simábbá kell válnia;\n- Javítva egy probléma a helyi szerverrel, ahol a szerver nem érhető el más eszközök számára.;\n- a két mappa tartalmának összehasonlításának funkciója hozzá lett adva. Ehhez ki kell választani a mappákat;\n- javított az idézet korrekció funkció a fordító, most már csak eltávolítani igazán haszontalan idézetek, de hibák fordulhatnak elő.;\n- továbbfejlesztett kiválasztási menü a szerkesztőben, bővített csak olvasható módban;\n- kisebb javítások és fejlesztések;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "Új verzió 261211:\n- hozzáadott mappa színválasztó beállítás, minden téma külön-külön;\n- most mentheti az Egyéni szerkesztő témákat a Beállítások Biztonsági mentésébe.;\n- Javítva egy hiba, amikor leállítja a helyi szerver, ami a program összeomlik;\n- továbbfejlesztett meghatározása stílusú húrok a fordító;\n- hibajavítások, különböző fejlesztések;",
     "strip_changes": ""
 }

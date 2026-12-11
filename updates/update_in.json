@@ -1,15 +1,15 @@
 {
     "lang": "in",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "Baru dalam versi 26/1209:\n- mengoptimalkan fungsi perbandingan file teks, seharusnya menjadi lebih cepat dan lebih lancar;\n- memperbaiki masalah dengan server lokal di mana server mungkin tidak tersedia untuk perangkat lain.;\n- fungsi membandingkan isi dua folder telah ditambahkan. Untuk ini, folder harus dipilih;\n- meningkatkan fitur koreksi kutipan di penerjemah, sekarang seharusnya hanya menghapus kutipan yang benar-benar tidak berguna, tetapi kesalahan dapat terjadi.;\n- menu pilihan yang ditingkatkan di editor, diperluas untuk mode hanya-baca;\n- perbaikan kecil dan peningkatan;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "Baru dalam versi 261211:\n- menambahkan pengaturan pemilihan warna folder, untuk setiap tema secara terpisah;\n- Anda sekarang dapat menyimpan tema editor khusus di cadangan pengaturan.;\n- memperbaiki kesalahan saat menghentikan server lokal, yang menyebabkan program mogok;\n- peningkatan definisi string bergaya di penerjemah;\n- perbaikan bug, berbagai peningkatan;",
     "strip_changes": ""
 }

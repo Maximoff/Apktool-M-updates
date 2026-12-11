@@ -1,15 +1,15 @@
 {
     "lang": "es",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "Nuevo en la versión 261209:\n- función de comparación de archivos de texto optimizado, debería ser más rápido y más suave;\n- se corrigió un problema con el servidor local donde el servidor podría no estar disponible para otros dispositivos;\n- se agregó la función de comparar el contenido de dos carpetas, para esta carpeta es necesario resaltar;\n- se ha mejorado la función de corrección de comillas en el traductor, ahora solo debería eliminar las comillas realmente inútiles, pero puede haber errores;\n- menú de selección mejorado en el Editor, ampliado para el modo de solo lectura;\n- correcciones menores y mejoras;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "Nuevo en la versión 261211:\n- se ha añadido la personalización de la selección de color de las carpetas, para cada tema por separado;\n- en la configuración de copia de seguridad ahora puede guardar temas personalizados Editor;\n- se corrigió un error al detener el servidor local que causaba que el programa se bloqueara;\n-mejora de la definición de cadenas con estilo en el traductor;\n- corrección de errores, varias mejoras;",
     "strip_changes": ""
 }

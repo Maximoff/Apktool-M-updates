@@ -1,15 +1,15 @@
 {
     "lang": "cs",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "Nový ve verzi 261209:\n- Optimalizovaná funkce porovnávání textových souborů, měla by být rychlejší a plynulejší;\n- Opraven problém s místním serverem, kdy server mohl být nedostupný pro jiná zařízení;\n- Přidána funkce porovnání obsahu dvou složek, pro tuto složku je třeba vybrat;\n- Vylepšená funkce opravy uvozovek v Překladači, nyní by měla odstranit pouze opravdu zbytečné uvozovky, ale mohou nastat chyby;\n- vylepšená nabídka zvýraznění v editoru, rozšířená pro režim pouze čtení;\n- drobné opravy a vylepšení;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "Nový ve verzi 261211:\n- Přidáno nastavení výběru barvy složek, pro každé téma zvlášť;\n- do zálohy nastavení lze nyní uložit vlastní motivy editoru;\n- Opravena chyba při zastavení místního serveru, která způsobuje krach programu;\n- vylepšená definice styled řádků v překladateli;\n- Oprava chyb, různá vylepšení;",
     "strip_changes": ""
 }

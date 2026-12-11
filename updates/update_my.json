@@ -1,15 +1,15 @@
 {
     "lang": "my",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "ဗားရှင်း 26/1209 တွင်အသစ်:\n-စာသားဖိုင်နှိုင်းယှဉ်မှု function ကို optimized,၎င်းသည်ပိုမိုမြန်ဆန်ပြီးချောမွေ့လာသင့်သည်;\n-အခြားကိရိယာများအတွက်ဆာဗာကိုမရရှိနိုင်သောဒေသတွင်းဆာဗာနှင့်ပြဿနာတစ်ခုကိုပြင်ဆင်သည်။;\n-folder နှစ်ခု၏အကြောင်းအရာများကိုနှိုင်းယှဉ်ခြင်း၏လုပ်ဆောင်ချက်ကိုထည့်သွင်းထားသည်။ ဒီအတွက် folder တွေကိုရွေးရပါမယ်။;\n-ဘာသာပြန်စက်တွင် quote correction feature ကိုတိုးတက်စေသည်၊ယခုတွင်အမှန်တကယ်အသုံးမဝင်သော quote များကိုသာဖယ်ရှားသင့်သည်၊သို့သော်အမှားများဖြစ်ပေါ်နိုင်သည်။;\n-ပိုကောင်းသောရွေးချယ်မှု menu ကိုအယ်ဒီတာ,ဖတ်ရန်သာ mode ကိုတိုးချဲ့;\n-အသေးစားပြင်ဆင်မှုများနှင့်တိုးတက်မှုများ;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "ဗားရှင်း 261211 တွင်အသစ်:\n-folder ကိုအရောင်ရွေးချယ်မှု setting ကိုထည့်သွင်း,သီးခြား theme တစ်ခုစီအတွက်;\n-အခု settings backup ထဲမွာ custom editor themeေတြကို save လုပ္ႏိုင္ပါၿပီ။;\n-ဒေသတွင်း server ကိုရပ်တန့်သောအခါအမှားတစ်ခုပြင်ဆင်,ပရိုဂရမ်ကို crash ဖြစ်စေသည်;\n-ဘာသာပြန်စက်တွင် styled string များ၏ပိုမိုကောင်းမွန်သောအဓိပ္ပာယ်ဖွင့်ဆိုချက်;\n-bug fixes,အမျိုးမျိုးသောတိုးတက်မှုများ;",
     "strip_changes": ""
 }

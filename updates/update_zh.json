@@ -1,15 +1,15 @@
 {
     "lang": "zh",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "新版本26/1209:\n-优化了文本文件比较功能，应该会变得更快更流畅;\n-修复了本地服务器可能对其他设备不可用的问题。;\n-增加了比较两个文件夹内容的功能。 为此，必须选择文件夹;\n-改进了翻译器中的报价更正功能，现在它应该只删除真正无用的报价，但可能会出现错误。;\n-在编辑器中改进了选择菜单，扩展为只读模式;\n-小修复和改进;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "新版261211:\n-增加了文件夹颜色选择设置，每个主题分别;\n-您现在可以在设置备份中保存自定义编辑器主题。;\n-修复了停止本地服务器时导致程序崩溃的错误;\n-改进了翻译器中样式字符串的定义;\n-bug修复，各种改进;",
     "strip_changes": ""
 }

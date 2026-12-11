@@ -7,9 +7,9 @@
     "size_armeabi-v7a": "12,75 MiB",
     "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "11\/12\/2026 20:48 (GMT+3)",
-    "loadurl": "https:\/\/raw.githubusercontent.com\/Maximoff\/Apktool-M-updates\/main\/files\/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
-    "vt_url": "\nhttps:\/\/www.virustotal.com\/gui\/file\/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432\/detection",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
     "changes": "Новое в версии 261211:\n- добавлена настройка выбора цвета папок, для каждой темы отдельно;\n- в бэкап настроек теперь можно сохранить пользовательские темы редактора;\n- исправлена ошибка при остановке локального сервера, приводящая к крашу программы;\n- улучшено определение styled-строк в переводчике;\n- исправление ошибок, разные улучшения;",
     "strip_changes": ""
 }

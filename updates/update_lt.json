@@ -1,15 +1,15 @@
 {
     "lang": "lt",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "Nauja versija 261209:\n- optimizuota tekstinių failų palyginimo funkcija, turėtų būti greitesnė ir sklandesnė;\n- išspręsta problema su vietiniu serveriu, kai serveris gali būti nepasiekiamas kitiems įrenginiams;\n- pridėta dviejų aplankų turinio palyginimo funkcija, šiam aplankui reikia pabrėžti;\n- patobulinta vertėjo kabučių taisymo funkcija, dabar ji turėtų pašalinti tik tikrai nenaudingas kabutes, tačiau gali atsirasti klaidų;\n- patobulintas pažymėjimo meniu redaktoriuje, išplėstas tik skaitymo režimui;\n- smulkūs pataisymai ir patobulinimai;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "Nauja versija 261211:\n- pridėta aplankų spalvos parinkimo parinktis, kiekvienai temai atskirai;\n- Backup nustatymai dabar galite išsaugoti pasirinktines redaktoriaus temas;\n- Ištaisyta klaida sustabdant vietinį serverį, dėl kurio programa sugenda;\n- patobulintas vertėjo styled eilučių apibrėžimas;\n klaidų taisymas, Įvairūs patobulinimai;",
     "strip_changes": ""
 }

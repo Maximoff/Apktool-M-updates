@@ -1,15 +1,15 @@
 {
     "lang": "vi",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "Mới trong phiên bản 26/1209:\n- tối ưu hóa chức năng so sánh tệp văn bản, nó sẽ trở nên nhanh hơn và mượt mà hơn;\n- đã khắc phục sự cố với máy chủ cục bộ nơi máy chủ có thể không khả dụng cho các thiết bị khác.;\n- chức năng so sánh nội dung của hai thư mục đã được thêm vào. Đối với điều này, các thư mục phải được chọn;\n- cải thiện tính năng chỉnh sửa trích dẫn trong trình dịch, bây giờ nó chỉ nên loại bỏ các trích dẫn thực sự vô dụng, nhưng lỗi có thể xảy ra.;\n- menu lựa chọn được cải thiện trong trình chỉnh sửa, mở rộng cho chế độ chỉ đọc;\n- sửa chữa nhỏ và cải tiến;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "Mới trong phiên bản 261211:\n- đã thêm cài đặt lựa chọn màu thư mục, cho từng chủ đề riêng biệt;\n- bây giờ bạn có thể lưu các chủ đề trình chỉnh sửa tùy chỉnh trong bản sao lưu cài đặt.;\n- đã sửa lỗi khi dừng máy chủ cục bộ, khiến chương trình gặp sự cố;\n- cải thiện định nghĩa của chuỗi theo kiểu trong trình dịch;\n- sửa lỗi, cải tiến khác nhau;",
     "strip_changes": ""
 }

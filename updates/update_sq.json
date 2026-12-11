@@ -1,15 +1,15 @@
 {
     "lang": "sq",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "E re në versionin 26/1209:\n- optimizuar funksionin e krahasimit të skedarit të tekstit, duhet të bëhet më i shpejtë dhe më i butë;\n- rregulloi një problem me serverin lokal ku serveri mund të jetë i padisponueshëm për pajisjet e tjera.;\n- është shtuar funksioni i krahasimit të përmbajtjes së dy dosjeve. Për këtë, dosjet duhet të zgjidhen;\n- përmirësimi i funksionit të korrigjimit të kuotave në përkthyes, tani duhet të heqë vetëm kuotat me të vërtetë të padobishme, por mund të ndodhin gabime.;\n- menuja e përmirësuar e përzgjedhjes në redaktues, e zgjeruar për modalitetin vetëm për lexim;\n- rregullime dhe përmirësime të vogla;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "E re në versionin 261211:\n- vendosja e zgjedhjes së ngjyrave të dosjeve të shtuara, për secilën temë veç e veç;\n- tani mund të ruani temat e redaktorit të personalizuar në rezervimin e cilësimeve.;\n- rregulloi një gabim kur ndalon serverin lokal, i cili shkakton prishjen e programit;\n- përkufizimi i përmirësuar i vargjeve të stiluara në përkthyes;\n- rregullime të gabimeve, përmirësime të ndryshme;",
     "strip_changes": ""
 }

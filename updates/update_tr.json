@@ -1,15 +1,15 @@
 {
     "lang": "tr",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "261209 sürümündeki yenilikler:\n- metin dosyalarını karşılaştırma fonksiyonu optimize edildi, daha hızlı ve akıcı hale gelmeli;\n- yerel sunucuyla ilgili bir sorun düzeltildi, sunucu diğer cihazlar için erişilemez olabiliyordu;\n- iki klasörün içeriğini karşılaştırma özelliği eklendi, bunun için klasörlerin seçilmesi gerekiyor;\n- çeviricideki tırnak işaretlerini düzeltme özelliği iyileştirildi, artık yalnızca gerçekten gereksiz olan tırnak işaretleri silinmeli, ancak hatalar ortaya çıkabilir;\n- editördeki seçim menüsü iyileştirildi, salt okuma modu için genişletildi;\n- Küçük düzeltmeler ve iyileştirmeler;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "261211 sürümündeki yenilikler:\n- klasör renk seçimi ayarı eklendi, her tema için ayrı ayrı;\n- ayarların yedeklenmesinde artık kullanıcı tanımlı editör temaları kaydedilebilir;\n- yerel sunucunun durdurulması sırasında programın çökmesine neden olan bir hata düzeltildi;\n- çeviricide styled-stringlerin tanımı iyileştirildi;\n- hatalar düzeltildi, çeşitli iyileştirmeler yapıldı;",
     "strip_changes": ""
 }

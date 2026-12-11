@@ -1,15 +1,15 @@
 {
     "lang": "ja",
-    "build": 2026120901,
-    "name": "Apktool_M_v2.4.0-261209(2026120901)",
+    "build": 2026121101,
+    "name": "Apktool_M_v2.4.0-261211(2026121101)",
     "size": "16,24 MiB",
     "size_arm64-v8a": "13,20 MiB",
-    "size_armeabi-v7a": "12,74 MiB",
-    "size_x86": "13,48 MiB",
+    "size_armeabi-v7a": "12,75 MiB",
+    "size_x86": "13,49 MiB",
     "size_x86_64": "13,32 MiB",
-    "date": "09/12/2026 17:44 (GMT+3)",
-    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261209(2026120901).apk?b=01",
-    "vt_url": "https://www.virustotal.com/gui/file/40bfa266fa82d4535e9bc1457c7342db8db9b642f1dd475c42ce81af9f3ecabd/detection",
-    "changes": "バージョン26/1209の新機能:\n-テキストファイルの比較機能を最適化し、それがより速く、よりスムーズになるはずです;\n-サーバーが他のデバイスに利用できない可能性があるローカルサーバーの問題を修正しました。;\n-二つのフォルダの内容を比較する機能が追加されました。 このためには、フォルダを選択する必要があります;\n-翻訳者の引用補正機能を改善し、今では本当に役に立たない引用符を削除する必要がありますが、エラーが発生する可能性があります。;\n-エディタで改善された選択メニューは、読み取り専用モードのために展開されました;\n-マイナーな修正と改善;",
+    "date": "11/12/2026 20:48 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261211(2026121101).apk?b=01",
+    "vt_url": "\nhttps://www.virustotal.com/gui/file/c9a575213458699b1ffa3217cc5c45d1130c75fd1e86bb582cb9f3f7eb17f432/detection",
+    "changes": "バージョン261211の新機能:\n-個別に各テーマのために、フォルダの色選択設定を追加しました;\n-あなたは今、設定のバックアップにカスタムエディタのテーマを保存することができます。;\n-プログラムがクラッシュする原因となるローカルサーバーを停止するときにエラーを修正しました;\n-翻訳者のスタイル付き文字列の改善された定義;\n-バグ修正、さまざまな改善;",
     "strip_changes": ""
 }
