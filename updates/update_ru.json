@@ -7,9 +7,9 @@
     "size_armeabi-v7a": "12,78 MiB",
     "size_x86": "13,52 MiB",
     "size_x86_64": "13,36 MiB",
-    "date": "30\/12\/2026 20:11 (GMT+3)",
-    "loadurl": "https:\/\/raw.githubusercontent.com\/Maximoff\/Apktool-M-updates\/main\/files\/Apktool_M_v2.4.0-261230(2026123001).apk?b=01",
-    "vt_url": "https:\/\/www.virustotal.com\/gui\/file\/a84e02686205ba41b1038889b284ed18146479d04acc1a61b4c0c1a0ada6a7de\/detection",
+    "date": "30/12/2026 20:11 (GMT+3)",
+    "loadurl": "https://raw.githubusercontent.com/Maximoff/Apktool-M-updates/main/files/Apktool_M_v2.4.0-261230(2026123001).apk?b=01",
+    "vt_url": "https://www.virustotal.com/gui/file/a84e02686205ba41b1038889b284ed18146479d04acc1a61b4c0c1a0ada6a7de/detection",
     "changes": "Новое в версии 261230:\n- функция \"заменить пустышкой\" теперь доступна для основных аудиофайлов, а не только для картинок;\n- обновлены языковые переводы;\n- исправление ошибок, улучшения;",
     "strip_changes": ""
 }
